@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.allbox {
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+}
+.first {
+  display: flex;
+  background-color: rgb(24, 24, 87);
+}
+.box1 {
+  display: grid;
+  gap: 10px;
+  background-color: black;
+  row-gap: 10px;
+  padding-bottom: 30px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 200px 200px;
+  grid-template-areas:
+    "red1 red2 red3"
+    "green1 green2 green3";
+}
+.child1 {
+  grid-area: red1;
+  background-color: red;
+}
+.child2 {
+  grid-area: red2;
+  background-color: darkorange;
+}
+.child3 {
+  grid-area: red3;
+  background-color: orange;
+}
+.child4 {
+  grid-area: green1;
+  background-color: darkgreen;
+}
+.child5 {
+  grid-area: green2;
+  background-color: darkolivegreen;
+}
+.child6 {
+  grid-area: green3;
+  background-color: green;
+}
+
+.box2 {
+  display: grid;
+  gap: 10px;
+  background-color: black;
+  row-gap: 10px;
+  padding-bottom: 30px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 200px 200px;
+  grid-template-areas:
+    "red1 red1 red2"
+    "green1 green2 red2";
+}
+
+.child11 {
+  grid-area: red1;
+  background-color: red;
+}
+.child21 {
+  grid-area: red1;
+  background-color: red;
+}
+.chidl31 {
+  grid-area: red2;
+  background-color: orange;
+}
+.child41 {
+  grid-area: red2;
+  background-color: orange;
+}
+.child51 {
+  grid-area: green1;
+  background-color: green;
+}
+.child61 {
+  grid-area: green2;
+  background-color: lightgreen;
+}
+
+.box3 {
+  display: grid;
+  gap: 10px;
+  padding-bottom: 30px;
+  background-color: black;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 200px 300px 200px;
+  grid-template-areas:
+    "a a a"
+    "b c c"
+    "d d d";
+}
+.child12 {
+  grid-area: a;
+  background-color: orange;
+}
+.child22 {
+  grid-area: a;
+  background-color: orange;
+}
+.chidl32 {
+  grid-area: a;
+  background-color: orange;
+}
+.child42 {
+  grid-area: b;
+  background-color: darkgreen;
+}
+.child52 {
+  grid-area: c;
+  background-color: red;
+}
+.child62 {
+  grid-area: c;
+  background-color: red;
+}
+.child72 {
+  grid-area: d;
+  background-color: olive;
+}
+.child82 {
+  grid-area: d;
+  background-color: olive;
+}
+.child92 {
+  grid-area: d;
+  background-color: olive;
+}
+
+.box4 {
+  display: grid;
+  grid-template-columns: 400px 400px;
+  grid-template-rows: 300px 500px 300px;
+  gap: 10px;
+}
+
+/* .box5 {
+  display: grid;
+  gap: 10px;
+  background-color: black;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 100px 100px 100px 100px 100px 100px;
+  grid-template-areas:
+    "d or o r g or "
+    "y d or o y r"
+    "d r g or d g";
+}
+
+.a1 {
+  grid-area: d;
+  background-color: darkgreen;
+}
+.a2 {
+  grid-area: or;
+  background-color: orange;
+}
+.a3 {
+  grid-area: o;
+  background-color: olive;
+}
+.a4 {
+  grid-area: r;
+  background-color: red;
+}
+.a5 {
+  grid-area: g;
+  background-color: green;
+}
+.a6 {
+  grid-area: or;
+  background-color: orange;
+}
+.a7 {
+  grid-area: y;
+  background-color: yellow;
+}
+.a8 {
+  grid-area: or;
+  background-color: orange;
+}
+.a9 {
+  grid-area: d;
+  background-color: darkgreen;
+}
+.a10 {
+  grid-area: or;
+  background-color: orange;
+}
+.a11 {
+  grid-area: d;
+  background-color: darkgreen;
+}
+.a12 {
+  grid-area: or;
+  background-color: orange;
+}
+.a13 {
+  grid-area: d;
+  background-color: darkgreen;
+}
+.a14 {
+  grid-area: or;
+  background-color: orange;
+}
+.a15 {
+  grid-area: d;
+  background-color: darkgreen;
+}
+.a16 {
+  grid-area: or;
+  background-color: orange;
+}
+.a17 {
+  grid-area: or;
+  background-color: orange;
+}
+.a18 {
+  grid-area: d;
+  background-color: darkgreen;
+} */
